@@ -1,1 +1,1 @@
-Project status: main changed version
+Project status: conflict was resolved
